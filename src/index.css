@@ -1,0 +1,63 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #fbf6ef;
+}
+#root {
+  width: auto;
+  max-width: none;
+  border-inline: none;
+  text-align: left;
+}
+textarea,
+input,
+button {
+  font-family: inherit;
+}
+textarea::placeholder,
+input::placeholder {
+  color: #a89e94;
+}
+::selection {
+  background: #ffe0a6;
+}
+
+@keyframes ik-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes ik-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes ik-toast {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@media print {
+  header,
+  aside,
+  .ik-no-print {
+    display: none !important;
+  }
+}
